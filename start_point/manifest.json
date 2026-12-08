@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clang_cgreen:fff3b8c@sha256:dbc74117e36565b2a2049995c37fa463f47306d02c0d265f9c7201fc52b4c59f",
+  "image_name": "ghcr.io/cyber-dojo-languages/clang_cgreen:af8422f@sha256:1fb905af2e8191cdd262b7e2e34bc9a7549207d28118c13e06bfb26c0b241b3f",
   "display_name": "C (clang 23.1.8), Cgreen 1.7.0",
   "language": [
     "C (clang)",
