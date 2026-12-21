@@ -1,13 +1,13 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clang_cgreen:af8422f@sha256:1fb905af2e8191cdd262b7e2e34bc9a7549207d28118c13e06bfb26c0b241b3f",
-  "display_name": "C (clang 23.1.8), Cgreen 1.7.0",
+  "image_name": "ghcr.io/cyber-dojo-languages/clang_cgreen:af8422f@sha256:22d460e649fac00bf048f9a8a8b75155efb8904a1b8a33a952a617409c90c53e",
+  "display_name": "C (clang 23.1.8), Cgreen 1.7.2",
   "language": [
     "C (clang)",
     "23.1.8"
   ],
   "test_framework": [
     "Cgreen",
-    "1.7.0"
+    "1.7.2"
   ],
   "visible_filenames": [
     "hiker.c",
